@@ -1,0 +1,5 @@
+[
+{"Class": "I", "Length": "500-1000", "FileSize": 300, "OutputSize": 300},
+{"Class": "II", "Length": "1000-1500", "FileSize": 500, "OutputSize": 500},
+{"Class": "III", "Length": "2000-3000", "FileSize": 800, "OutputSize": 800}
+]

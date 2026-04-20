@@ -1,0 +1,5 @@
+[
+{"VM": "VM1", "MIPS": 1000, "RAM": 2048, "Bandwidth": 1000, "Storage": 100, "Cost": 0.021},
+{"VM": "VM2", "MIPS": 500, "RAM": 1024, "Bandwidth": 1000, "Storage": 100, "Cost": 0.019},
+{"VM": "VM3", "MIPS": 250, "RAM": 512, "Bandwidth": 1000, "Storage": 100, "Cost": 0.014}
+]
